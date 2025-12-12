@@ -20,7 +20,7 @@
     "@mui/x-date-pickers": "^8.11.3",
     "dayjs": "^1.11.18",
     "dotenv": "^17.2.2",
-    "next": "15.5.2",
+    "next": "15.5.9",
     "query-string": "^9.3.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
